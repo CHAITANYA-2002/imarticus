@@ -2,7 +2,7 @@
 
 # Data Analytics Portfolio
 
-**Chaitanya Khandelwal** · SQL · Python · MySQL · Excel · Streamlit
+**Chaitanya Khurana** · SQL · Python · MySQL · Excel · Streamlit
 
 </div>
 
